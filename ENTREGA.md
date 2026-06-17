@@ -60,3 +60,22 @@ Al ser un poco raro y no poder aplicar el sistema de diseño directamente por se
 ```
 
 Probablemente tendría que haber sido mas explicito sobre los botones que quería estilar ya que simplemente le comenté la localización y fue un poco vaga
+
+## Parte B: OpenSpec
+
+```
+7daysofrain@Metis ai4devs-openspec-sandbox-202606-sr-2 % openspec --version
+1.4.1
+7daysofrain@Metis ai4devs-openspec-sandbox-202606-sr-2 % ls -R openspec 
+changes         config.yaml     specs
+
+openspec/changes:
+archive
+
+openspec/changes/archive:
+
+openspec/specs:
+7daysofrain@Metis ai4devs-openspec-sandbox-202606-sr-2 % 
+
+
+```
